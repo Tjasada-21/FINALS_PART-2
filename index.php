@@ -121,7 +121,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact'])) {
                         <div class="card-content">
                             <h3>Service Guarantee</h3>
                             <p>30-Day Warranty</p>
-                            <span class="card-trend">Quality assured/span>
+                            <span class="card-trend">Quality assured</span>
                         </div>
                     </div>
                 </div>
